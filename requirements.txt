@@ -1,0 +1,19 @@
+# Dependencias para la aplicación de Búsqueda Semántica con FAISS
+# Actividad IOMGAE - Modelos Generativos y Agentes Inteligentes
+
+# FAISS - Biblioteca de búsqueda vectorial eficiente
+# Usamos faiss-cpu para entornos sin GPU
+faiss-cpu>=1.7.4
+
+# Sentence Transformers - Para generar embeddings de texto
+# Incluye el modelo all-MiniLM-L6-v2 de 384 dimensiones
+sentence-transformers>=2.2.2
+
+# NumPy - Manipulación de arrays numéricos
+numpy>=1.24.0
+
+# Nota: También se instalarán automáticamente como dependencias:
+# - torch (PyTorch)
+# - transformers (Hugging Face)
+# - scikit-learn
+# - scipy
